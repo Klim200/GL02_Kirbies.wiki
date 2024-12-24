@@ -1,13 +1,12 @@
 # Utilisation :
 
 ## Options globales :
-
-`-h` or `--help`    :    Display the program help
-`-V`, `--version`   :    Display version.
-`--no-color`        :    Disable use of colors in output.
-`-v`, `--verbose`   :    Verbose mode: will also output debug messages.        
-`--quiet`           :    Quiet mode - only displays warn and error messages.   
-`--silent`          :    Silent mode: does not output anything, giving no indication of success or failure other than the exit code.
+* **-h or --help    :**    Display the program help
+* **-V, --version   :**    Display version.
+* **--no-color      :**    Disable use of colors in output.
+* **-v, --verbose   :**    Verbose mode: will also output debug messages.        
+* **--quiet         :**    Quiet mode - only displays warn and error messages.   
+* **--silent        :**    Silent mode: does not output anything, giving no indication of success or failure other than the exit code.
 
 `$ node caporalCli.js <command> fileToParse [args] [-options]`
 
