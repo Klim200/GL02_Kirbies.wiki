@@ -135,3 +135,13 @@ Options :
 
 
 # IV. Amélioration et corrections possibles 
+Toutes les améliorations ou corrections possibles sont disponibles dans la rubrique "Issues" de GitHub.
+
+**Problèmes :**
+* Certains formats invalides sont acceptés par le logiciel ce qui peut créer des bugs lors de l'utilisation.
+* Retirer l'affichage de la liste des disponibilités lorsqu'une salle n'existe pas dans le fichier.
+* Le programme ne permet pas de vérifier que deux cours se chevauchent. Des salles peuvent donc être surexploitées.
+
+**Améliorations :**
+* Il serait intéressant que l'ouverture des pie charts soit automatique.
+* Afin d'accroitre la sécurité du programme, il serait bien de demander l'authentification des utilisateurs pour chaque commande.
