@@ -10,16 +10,16 @@ Each course begins with a ‘+’ followed by a unique ‘course-code’. The co
 of two letters and two digits.
 
 **Time Slot :**
-<time-slot> = <slot-id> "," <type> "," <capacity> "," <time> "," <group-id> "," <room> "//" CRLF
+time-slot = slot-id "," type "," capacity "," time "," group-id\> "," \<room\> "//" CRLF
 <slot-id> = DIGIT
-<type> = ALPHA 1-2DIGIT ## Changed to this --> <type> = ALPHA DIGIT ##
+<type> = ALPHA 1-2DIGIT 
 <capacity> = "P=" 1-3DIGIT
 <time> = "H=" day WSP <time-range>
 <day> = 1-2ALPHA
 <time-range> = <time-start> "-" <time-end>
 <time-start> = 1-2DIGIT ":" 2DIGIT
 <time-end> = 1-2DIGIT ":"2DIGIT
-<groupe-id> = "F" 1(DIGIT / ALPHA) ## Changed to this --> <groupe-id> = "F" DIGIT ##
+<groupe-id> = "F" 1(DIGIT / ALPHA) 
 <room> = "S=" <room-code>
 <room-code> = (1ALPHA 3DIGIT) / (3ALPHA 1DIGIT)
 
