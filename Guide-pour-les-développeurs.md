@@ -26,7 +26,7 @@ of two letters and two digits.
 Each time slot is represented by a unique ‘slot-id’, followed by information such as type, participant capacity, time, day, group ID, and room code.
 
 # III. Organisation 
-** Dépendances :** 
+**Dépendances :** 
 * "jasmine": "^3.6.3"
 * "@caporal/core": "^2.0.7",
 * "colors": "^1.4.0",
