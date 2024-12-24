@@ -10,7 +10,7 @@
 
 `$ node caporalCli.js <command> fileToParse [args] [-options]`
 
-## Check if <file> is a valid Cru file 
+## Check if file is a valid Cru file 
 `<command> : check`
 
 Arguments :
