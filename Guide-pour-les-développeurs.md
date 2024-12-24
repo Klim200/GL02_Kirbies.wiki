@@ -26,7 +26,7 @@ of two letters and two digits.
 Each time slot is represented by a unique ‘slot-id’, followed by information such as type, participant capacity, time, day, group ID, and room code.
 
 # III. Organisation 
-##1) Dépendances :
+## 1) Dépendances :
 * "jasmine": "^3.6.3"
 * "@caporal/core": "^2.0.7",
 * "colors": "^1.4.0",
@@ -34,7 +34,7 @@ Each time slot is represented by a unique ‘slot-id’, followed by information
 * "punycode": "^2.3.1",
 * "quickchart-js": "^3.1.3"
 
-##2) Organisation du programme :
+## 2) Organisation du programme :
 Le programme utilise le framework CaporalCli.js afin d'utiliser le programme. 
 
 On utilise les fichiers suivant : 
@@ -57,6 +57,81 @@ La commande `node CaporalCli.js <commande>` donne accès aux commandes suivantes
 * verifySchedule
 * utilizedRoom
 
-##3) Description des commandes 
+## 3) Description des commandes 
+### Options globales :
+
+**-h or --help 	   :**	  Display the program help  
+**-V, --version    :**    Display version.  
+**--no-color       :**    Disable use of colors in output.  
+**-v, --verbose    :**    Verbose mode: will also output debug messages.        
+**--quiet          :**    Quiet mode - only displays warn and error messages.   
+**--silent         :**    Silent mode: does not output anything, giving no indication of success or failure other than the exit code.  
+
+<node caporalCli.js <command> fileToParse [args] [-options]>
+
+### Commandes : 
+**<command> : check**
+
+Options :
+* **-t or --showTokenize :**	Display the tokenization result 
+* **-d or --showDebug    :** 	Display each step of the analysis
+
+**<command> : findCourseRooms**
+
+Arguments :
+* **file		:**  The Cru file where you want to search (e.g. "edt.cru")
+* **course	:**  The course for which you want to know the associated rooms (e.g. "CM02")
+
+Options :
+* **-c or --capacity :** Display the capacity of the rooms associated with the given course
+
+**<command> : findRomCapacity**
+
+Arguments :
+* **file		:**   The Cru file where you want to search (e.g. "edt.cru")
+* **room		:**   The room for which you want to know the capacity (e.g. "A105")
+
+**<command> : freeSlotsForRoom**
+
+Arguments :
+* **file    :**   The Cru file where you want to search (e.g. "edt.cru")
+* **room	 	:**   The room for which you want to know the capacity (e.g. "A105")
+
+Options :
+* **-o or --occupied   :**   Shows the occupied slots of the room { default : false }
+* **-p or --percentage :**   Shows the percentage of occupancy of the room boolean
+
+
+**<command> : findAvailableRooms**
+
+Arguments :
+* **file		  :**   The Cru file where you want to search (e.g. "edt.cru")
+* **day		    :**   The day when for which you want the available room. Please only give the first lette of the day, in French ("L", "MA", "ME", "J", "V", or "S") 
+* **timeSlot	:**   The time slot for which you want the available rooms. Please write it with the format HH:MM-HH:MM (e.g. "10:00-12:00)
+
+**<command> : generateCalendar**
+
+Arguments : 
+* **selectedCourses :**   Comma-separated list of course codes (e.g.,"CL02,CL07")
+* **startDate       :**   The start date in YYYY-MM-DD format
+* **endDate         :**   The end date in YYYY-MM-DD format
+
+Options : 
+* **-o or --output <file>   :**   The output file where you want to save the calendar { default : "calendar.ics" }
+
+**<command> : verifySchedule**
+
+Arguments :
+* **file		:**   The Cru file where you want to search (e.g. "edt.cru")
+
+
+**<command> : utilizedRoom**
+
+Arguments :
+* **file  :**   The Cru file where you want to search (e.g. "edt.cru")
+
+Options :
+* **-p or --pieChart   :**   Shows a graphic representation of the occupancy of the room { default : false }
+
 
 # IV. Amélioration et corrections possibles 
