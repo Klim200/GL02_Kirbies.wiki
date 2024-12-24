@@ -26,7 +26,7 @@ of two letters and two digits.
 Each time slot is represented by a unique ‘slot-id’, followed by information such as type, participant capacity, time, day, group ID, and room code.
 
 # III. Organisation 
-**Dépendances :** 
+##1) Dépendances :
 * "jasmine": "^3.6.3"
 * "@caporal/core": "^2.0.7",
 * "colors": "^1.4.0",
@@ -34,7 +34,7 @@ Each time slot is represented by a unique ‘slot-id’, followed by information
 * "punycode": "^2.3.1",
 * "quickchart-js": "^3.1.3"
 
-**Organisation du programme :**
+##2) Organisation du programme :
 Le programme utilise le framework CaporalCli.js afin d'utiliser le programme. 
 
 On utilise les fichiers suivant : 
@@ -47,7 +47,16 @@ On utilise les fichiers suivant :
 * **userManager.js :** Permet de gérer les accès des différents rôles utilisateurs
 * **users.json :** base de données qui stockent les différents utilisateurs
 
-La commande `node CaporalCli.js \<commande\>` donne accès aux commandes suivantes :
-* 
+La commande `node CaporalCli.js <commande>` donne accès aux commandes suivantes :
+* check
+* findCourseRooms
+* findRoomCapacity
+* freeSlotsForRoom
+* findAvailableRooms
+* generateCalendar
+* verifySchedule
+* utilizedRoom
+
+##3) Description des commandes 
 
 # IV. Amélioration et corrections possibles 
