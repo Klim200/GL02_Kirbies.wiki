@@ -2,14 +2,14 @@
 **Description :**  The caporalCLI is a command-line tool that allows managing courses and time slots. It enables defining courses with unique codes, specifying time slots with detailed information such as type, capacity, time, day, group ID, and room code. The files are in cru format and should respect the following grammar.
 
 # II. Format de données 
-**Course Definition :**
+**Course Definition :**  
 \<course-def\> = "+" \<course-code\> CRLF *(\<time-slot\>)  
 \<course-code\> = 2ALPHA 2DIGIT  
 
 Each course begins with a ‘+’ followed by a unique ‘course-code’. The course code consists
-of two letters and two digits.
+of two letters and two digits.  
 
-**Time Slot :**
+**Time Slot :**  
 \<time-slot\> = \<slot-id\> "," \<type\> "," \<capacity\> "," \<time\> "," \<group-id\> "," \<room\> "//" CRLF  
 \<slot-id\> = DIGIT  
 \<type\> = ALPHA 1-2DIGIT   
