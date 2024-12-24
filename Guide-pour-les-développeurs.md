@@ -34,4 +34,20 @@ Each time slot is represented by a unique ‘slot-id’, followed by information
 * "punycode": "^2.3.1",
 * "quickchart-js": "^3.1.3"
 
+**Organisation du programme :**
+Le programme utilise le framework CaporalCli.js afin d'utiliser le programme. 
+
+On utilise les fichiers suivant : 
+* **CaporalCli.js :** Gère la structure du programme
+* **CruParser.js :** Fait le parsing des fichiers .cru pour les rendre exploitable
+* **GenerateICS.js :** : Génère les fichier.ics
+* **GeneratePieChart.js :** Génère les représentations visuelles
+* **Objet.js :** Décrit la structure d'un TimeSlot
+* **slotManager.js :** Décrit la structure des durées d'un cours (séparée en 30 min)
+* **userManager.js :** Permet de gérer les accès des différents rôles utilisateurs
+* **users.json :** base de données qui stockent les différents utilisateurs
+
+La commande `node CaporalCli.js \<commande\>` donne accès aux commandes suivantes :
+* 
+
 # IV. Amélioration et corrections possibles 
