@@ -32,7 +32,8 @@ Each time slot is represented by a unique ‘slot-id’, followed by information
 * "colors": "^1.4.0",
 * "ics": "^3.8.1",
 * "punycode": "^2.3.1",
-* "quickchart-js": "^3.1.3"
+* "quickchart-js": "^3.1.3",
+* "open": "^8.4.2"
 
 ## 2) Organisation du programme :
 Le programme utilise le framework CaporalCli.js afin d'utiliser le programme. 
